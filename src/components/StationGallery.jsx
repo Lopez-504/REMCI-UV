@@ -46,9 +46,12 @@ const StationGallery = () => {
         </p> 
         </div>
         <div className="station-overview-grid"> 
-          {STATIONS.map((station) => ( <StationOverviewCard key={station.id} station={station} /> ))} 
+          {STATIONS
+            .filter((station) => station.images?.length >= 2)
+            .map((station) => ( <StationOverviewCard key={station.id} station={station} /> ))} 
         </div> 
-      </section> 
+    </section> 
+
     <div className="station-gallery">
       <div className="gallery-card">      
           <div className='title-select'>

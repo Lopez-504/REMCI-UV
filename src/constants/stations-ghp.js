@@ -95,8 +95,35 @@ export const STATIONS = [
     link: "https://www.weatherlink.com/embeddablePage/show/745c3c317c794f5a81f5a777bde785b5/summary"
   },
 
-  /* 
   { id: "4", 
+    name: "Llay-Llay UV", 
+    loc: 'Llay-Llay, Chile', 
+    color: '#030ee5',
+    lat: -32.836374, 
+    lng: -70.977435, 
+    elev: '379.0',
+    elevUnit: "masl",
+    instdate:'-/-/2026',
+    timezone: 'America/Santiago',
+    brand: 'Davis Vantage Pro2',
+    status: 'offline',
+    images: [
+      "images/llayllay.jpg",
+    ],
+    variables: [
+      "temp",
+      "rh",
+      "dew",
+      "ws",
+      "wd",
+      "wg",
+      "press",
+      "accRain"
+    ],
+    link: "https://www.weatherlink.com/embeddablePage/show/745c3c317c794f5a81f5a777bde785b5/summary"
+  },
+  /* 
+  { id: "5", 
     name: "Home", 
     loc: 'Villa Alemana, Chile', 
     color: '#1602eb',

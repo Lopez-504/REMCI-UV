@@ -33,9 +33,9 @@ const MapView = ({ setSelectedStation }) => {
           center={[-32.9, -70.97]}
           zoom={9.2}
           style={{ height: '100%', width: '100%' }}
-          scrollWheelZoom={false}
+          scrollWheelZoom={true}
         >
-          <TileLayer url="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png" />
+          <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' url="https://{s}.tile.opentopomap.org/{z}/{x}/{y}{r}.png" />
 
           {STATIONS.map((station) => (
             <Marker

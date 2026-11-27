@@ -41,7 +41,6 @@ const customSvgIcon = L.divIcon({className: 'custom-weather-station-marker',
 });
 
 
-
 const OverviewMap = () => {
   const { t } = useTranslation("common");
 
@@ -80,13 +79,12 @@ const OverviewMap = () => {
           <MapContainer
             center={[-33.0, -71.1]}
             zoom={10}
-            scrollWheelZoom={false}
+            scrollWheelZoom={true}
             className="omg-leaflet-map"
           >
-            <TileLayer
-              attribution="&copy; OpenStreetMap contributors"
-              url="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png"
-            />
+            <TileLayer 
+              url="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png" 
+/>
 
             {STATIONS.map((station) => (
               <Marker
@@ -111,7 +109,7 @@ const OverviewMap = () => {
               </Tooltip>
               <Circle center={[station.lat, station.lng]} 
                       pathOptions={{ color: station.color ,fillColor: station.color }} 
-                      radius={6500} />
+                      radius={7000} />
               </Marker>
             ))}
           </MapContainer>
